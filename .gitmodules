@@ -1,0 +1,3 @@
+[submodule "themes/phwctheme"]
+	path = themes/phwctheme
+	url = https://github.com/zazzyzeph/phwctheme
